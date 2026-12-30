@@ -65,3 +65,11 @@ I'm passionate about programming, Artificial Intelligence, and building creative
 </p>
 
 ---
+
+## 💡 Developer Mindset
+
+<p align="center">
+  <i>"First, solve the problem. Then, write the code."</i>
+</p>
+
+---
