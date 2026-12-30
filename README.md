@@ -1,29 +1,42 @@
-Hi there, I’m Farshid 👋
+# Hi there, I'm Farshid 👋
 
-Computer Engineering Student | Developer
+### 💻 Computer Engineering Student | Developer
 
-I’m passionate about software development, Artificial Intelligence, and building useful projects.
+I'm passionate about programming, Artificial Intelligence, and building creative software solutions.
 
-💻 Skills & Technologies
+---
 
-• Python
-• C++
-• C#
-• JavaScript
-• HTML & CSS
-• PHP
+### 🛠️ Languages & Tools
 
-🚀 Interests
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,cpp,cs,js,html,css,php,git,github,vscode" />
+</p>
 
-• Artificial Intelligence
-• Machine Learning
-• Software Development
-• Web Development
+---
 
-🎯 Current Focus
+### 🚀 Areas of Interest
 
-Improving my programming skills and building practical projects.
+- Artificial Intelligence
+- Machine Learning
+- Software Development
+- Web Development
 
-⸻
+---
 
-Always learning. Always building.
+### 🎯 Currently
+
+- Improving my programming skills
+- Exploring AI and Machine Learning
+- Learning by building practical projects
+
+---
+
+### 📫 Connect With Me
+
+- GitHub: [@MfarshidH](https://github.com/MfarshidH)
+
+---
+
+<p align="center">
+  <i>Always learning. Always building. 🚀</i>
+</p>
