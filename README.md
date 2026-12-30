@@ -57,3 +57,11 @@ I'm passionate about programming, Artificial Intelligence, and building creative
 </p>
 
 ---
+
+## 📈 Contribution Graph
+
+<p align="center">
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MfarshidH&theme=tokyo-night&hide_border=true" width="100%" />
+</p>
+
+---
