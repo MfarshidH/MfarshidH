@@ -43,25 +43,8 @@ I'm passionate about programming, Artificial Intelligence, and building creative
 
 ---
 
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-stats-extended.vercel.app/api?username=MfarshidH&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
-  <img src="https://github-stats-extended.vercel.app/api/top-langs/?username=MfarshidH&layout=compact&theme=tokyonight&hide_border=true" height="165" />
-</p>
-
----
-
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=MfarshidH&label=PROFILE+VIEWS&color=1f6feb&style=for-the-badge" />
-</p>
-
----
-
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=MfarshidH&theme=tokyo-night&hide_border=true" width="100%" />
 </p>
 
 ---
