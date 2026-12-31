@@ -42,7 +42,6 @@ I'm passionate about programming, Artificial Intelligence, and building creative
 </p>
 
 ---
-
 ## 💡 Developer Mindset
 
 <p align="center">
