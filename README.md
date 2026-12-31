@@ -41,7 +41,7 @@ I'm passionate about programming, Artificial Intelligence, and building creative
   <img src="https://komarev.com/ghpvc/?username=MfarshidH&label=PROFILE+VIEWS&color=1f6feb&style=for-the-badge" />
 </p>
 
----
+
 ## 💡 Developer Mindset
 
 <p align="center">
