@@ -36,12 +36,12 @@ I'm passionate about programming, Artificial Intelligence, and building creative
 - GitHub: [@MfarshidH](https://github.com/MfarshidH)
 
 ---
-
-
-## 💡 Developer Mindset   <p align="center">
+ <p align="center">
   <img src="https://komarev.com/ghpvc/?username=MfarshidH&label=PROFILE+VIEWS&color=1f6feb&style=for-the-badge" />
 </p>
 
+
+## 💡 Developer Mindset  
 <p align="center">
   <i>Always learning. Always building. 🚀</i>
 </p>
